@@ -1,0 +1,18 @@
+﻿@using MVC_ModelsDZ.ViewModels;
+
+@model List<BookViewModel>
+
+<h2>Cписок книг</h2>
+@{
+    <div class="mt-3"></div>
+    <table class="table">
+        <tr><td>№</td><td>Название</td><td>Автор</td></tr>
+
+        @foreach (BookViewModel p in Model)
+        {
+            <tr><td>@p.Id</td><td>@p.Title</td><td>@p.Author</td></tr>
+        }
+    </table>
+}
+
+

@@ -1,0 +1,8 @@
+﻿@model MVC_ModelsDZ.ViewModels.AppointmentViewModel
+
+<h2>Подтверждение записи</h2>
+
+<p><strong>Причина приёма:</strong> @Model.Reason</p>
+<p><strong>Дата и время:</strong> @Model.AppointmentDate</p>
+
+<a asp-action="Create" class="btn btn-secondary">Записаться ещё раз</a>

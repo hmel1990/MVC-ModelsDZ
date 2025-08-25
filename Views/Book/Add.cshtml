@@ -1,0 +1,35 @@
+﻿@using MVC_ModelsDZ.ViewModels;
+@model BookViewModel;
+
+<h2>Добавление новой книги</h2>
+
+@if (Model?.Errors?.Length > 0)
+{
+    <div class="text-danger">
+        @Html.Raw(Model.Errors)
+    </div>
+}
+
+<form method="post">
+
+    <div class="form-group">
+        <label>ID</label>
+        <input type="number" name="Id" value=@Model?.Id class="form-control" placeholder="Enter ID">
+    </div>
+
+
+    <div class="form-group">
+        <label>Title</label>
+        <input type="text" name="Title" value=@Model?.Title class="form-control" placeholder="Enter Title">
+    </div>
+
+    <div class="form-group">
+        <label>Author</label>
+        <input type="text" name="Author" value=@Model?.Author class="form-control" placeholder="Enter Author">
+    </div>
+
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </div>
+</form>
+
